@@ -19,6 +19,10 @@ def classify(issue):
     labels = issue.get("labels", [])
     if "internal" in labels:
         return None
+    if "known-issue" in labels:
+        return "Known issues"
+    if "fixed-issue" in labels:
+        return "Fixed"
     if issue.get("type") == "Bug":
         return "Fixed" if issue.get("status") == "Done" else "Known issues"
     if issue.get("status") != "Done":

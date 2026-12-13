@@ -21,7 +21,7 @@ This skill produces a **draft** for review. It never publishes, and it never edi
    python .claude/skills/release-notes/generate.py samples/aha_release.json samples/jira_fix_version.json -o docs/release-notes-draft.md
    ```
 
-   Sorting rules: a Bug is Fixed when Done and Known issues otherwise. A Story is New when Done, or Improved when labelled `enhancement`. Anything labelled `internal` is excluded. Other unfinished items go to the gaps list.
+   Sorting rules, in order: an issue labelled `internal` is excluded. An issue labelled `known-issue` goes to Known issues, and one labelled `fixed-issue` goes to Fixed, whatever its status. Otherwise a Bug is Fixed when Done and Known issues otherwise. A Story is New when Done, or Improved when labelled `enhancement`. Other unfinished items go to the gaps list.
 
 2. Open the draft. For every gap that says "no customer-facing wording", rewrite that entry in customer language using `samples/style_guide.md`. Keep the Jira and Aha! references exactly as they are. Do not add features or claims that are not in the sources.
 
