@@ -1,0 +1,62 @@
+[
+  {
+    "key": "EXP-101",
+    "type": "Story",
+    "status": "Done",
+    "summary": "Add scheduled CSV export",
+    "customer_summary": "You can now schedule CSV exports to run daily or weekly.",
+    "aha_ref": "EXP-1",
+    "labels": []
+  },
+  {
+    "key": "EXP-102",
+    "type": "Story",
+    "status": "Done",
+    "summary": "Optimize dashboard query caching",
+    "customer_summary": "Dashboards load faster for accounts with large data sets.",
+    "aha_ref": "EXP-2",
+    "labels": ["enhancement"]
+  },
+  {
+    "key": "EXP-103",
+    "type": "Story",
+    "status": "Done",
+    "summary": "SSO for admin role",
+    "aha_ref": "EXP-3",
+    "labels": []
+  },
+  {
+    "key": "EXP-104",
+    "type": "Bug",
+    "status": "Done",
+    "summary": "CSV export drops header row when result is empty",
+    "customer_summary": "Fixed an issue where CSV exports with no rows were missing the header row.",
+    "aha_ref": null,
+    "labels": []
+  },
+  {
+    "key": "EXP-105",
+    "type": "Bug",
+    "status": "In Progress",
+    "summary": "Scheduled export uses wrong timezone offset",
+    "customer_summary": "Scheduled exports may run at the wrong time for some time zones. A fix is in progress.",
+    "aha_ref": "EXP-1",
+    "labels": []
+  },
+  {
+    "key": "EXP-106",
+    "type": "Story",
+    "status": "Done",
+    "summary": "Refactor internal logging",
+    "aha_ref": null,
+    "labels": ["internal"]
+  },
+  {
+    "key": "EXP-107",
+    "type": "Story",
+    "status": "To Do",
+    "summary": "Add audit trail for exports",
+    "aha_ref": null,
+    "labels": []
+  }
+]

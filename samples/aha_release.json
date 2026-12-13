@@ -1,0 +1,33 @@
+{
+  "release": {
+    "ref": "EXP-R-42",
+    "name": "Example Product 4.2",
+    "release_date": "2026-12-01"
+  },
+  "features": [
+    {
+      "ref": "EXP-1",
+      "name": "Scheduled exports",
+      "description": "Customers can schedule CSV exports to run daily or weekly.",
+      "status": "Shipped"
+    },
+    {
+      "ref": "EXP-2",
+      "name": "Faster dashboards",
+      "description": "Dashboards load faster for accounts with large data sets.",
+      "status": "Shipped"
+    },
+    {
+      "ref": "EXP-3",
+      "name": "Single sign-on for admins",
+      "description": "Admins can sign in with SSO.",
+      "status": "Shipped"
+    },
+    {
+      "ref": "EXP-4",
+      "name": "Bulk user import",
+      "description": "Admins can import users from a CSV file.",
+      "status": "Planned"
+    }
+  ]
+}
