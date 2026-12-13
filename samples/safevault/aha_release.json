@@ -1,0 +1,36 @@
+{
+  "release": {
+    "ref": "PROD-R-2",
+    "name": "Release 1.0",
+    "release_date": "2026-12-31",
+    "source": "https://m0n-workspace.aha.io/releases/PROD-R-2",
+    "theme": "This is a theme for an example release.",
+    "status": "In development"
+  },
+  "features": [
+    {
+      "ref": "PROD-1",
+      "name": "Example feature 1",
+      "description": "This release delivers backup and restore capabilities across all sites.\n\nUsers can backup:\n\n- Daily\n- Hourly\n- Weekly\n\nBackups are available up to 7 days from the day of retention. Backup days can be extended with upgrade subscription.\n\nUsers can restore:\n\n- Files\n- Systems\n- Databases\n\nRestore is currently enabled for AWS and Azure only for all regions.",
+      "status": "Ready to ship"
+    },
+    {
+      "ref": "PROD-2",
+      "name": "Example feature 2",
+      "description": "Backups are available for users with pro subscription",
+      "status": "Ready to ship"
+    },
+    {
+      "ref": "PROD-3",
+      "name": "Example feature 3",
+      "description": "Edit this description to define the details of the work that needs to be done.",
+      "status": "Ready to ship"
+    },
+    {
+      "ref": "PROD-4",
+      "name": "Example feature 4",
+      "description": "Edit this description to define the details of the work that needs to be done.",
+      "status": "Ready to ship"
+    }
+  ]
+}

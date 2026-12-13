@@ -1,0 +1,15 @@
+[
+  {
+    "key": "KAN-29",
+    "source": "https://monicaworkspace.atlassian.net/browse/KAN-29",
+    "type": "Task",
+    "status": "To Do",
+    "summary": "Known issue: Restore to an alternate location fails for paths longer than 260 characters",
+    "description": "**Dummy data.**\n\n## Description\n\nWhen you restore files to an alternate location on Windows and the destination path is longer than 260 characters, the restore job stops with the error `RST-4012: Destination path too long`. Files that fit within the limit in the same job are restored, and the job ends with the status Partially completed.\n\n## Workaround\n\nRestore to a folder closer to the drive root, for example `D:\\Restore`, and then move the files. You can also enable long path support in Windows (the `LongPathsEnabled` registry setting) and restart the SafeVault agent.\n\n## Deployments affected\n\n* DEP-A: Windows Server 2019 and 2022 (on-premises)\n\n## Deployments not affected\n\n* DEP-B: Linux\n* DEP-C: SafeVault Cloud\n\n## Planned fix\n\nVersion 1.0.1 (not committed)",
+    "customer_summary": null,
+    "aha_ref": null,
+    "parent": "KAN-28",
+    "fix_versions": [],
+    "labels": ["dummy-data", "known-issue", "release-1.0.0", "restore"]
+  }
+]
